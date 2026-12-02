@@ -1,0 +1,4 @@
+/* 1. Selector universal: aplica la fuente a todos los elementos */
+* {
+    font-family: 'Roboto', sans-serif;
+}
