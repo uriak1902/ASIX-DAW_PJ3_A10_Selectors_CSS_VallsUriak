@@ -1,4 +1,95 @@
-/* 1. Selector universal: aplica la fuente a todos los elementos */
+
+/* REGLA 1: El selector universal aplica la fuente de Google Fonts a todo el documento. */
 * {
     font-family: 'Roboto', sans-serif;
+}
+
+/* REGLA 2: El body tiene margen 0 y padding del 20% solamente a izquierda y derecha. */
+body {
+    margin: 0;
+    padding: 0 20%;
+}
+
+/* REGLA 3: Los h1 están subrayados, son de color darkcyan y están centrados. */
+h1 {
+    text-decoration: underline;
+    color: darkcyan;
+    text-align: center;
+}
+
+/* REGLA 4: Los elementos con la clase selector tienen color lightcyan. */
+.selector {
+    color: lightcyan;
+}
+
+/* REGLA 5: Los elementos con la clase selectors tienen padding del 5%, borde sólido darkcyan de 1px y esquinas de 5px. */
+.selectors {
+    padding: 5%;
+    border: 1px solid darkcyan;
+    border-radius: 5px;
+}
+
+/* REGLA 6: El elemento con ID universal tiene color lightgoldenrodyellow. */
+#universal {
+    color: lightgoldenrodyellow;
+}
+
+/* REGLA 7: Agrupación de los h2 con clase selector y los h2 con ID universal. */
+h2.selector, h2#universal {
+    background-color: darkcyan;
+    padding: 1%;
+    border-radius: 5px;
+}
+
+/* REGLA 8: Los elementos span tienen negrita fuerte, fondo negro y texto blanco. */
+span {
+    font-weight: 900;
+    background-color: black;
+    color: white;
+}
+
+/* REGLA 9: Los enlaces a que son hijos directos de un li no tienen subrayado. */
+li > a {
+    text-decoration: none;
+}
+
+/* REGLA 10: Los h3 tienen fondo rgba, padding de 0.5px y esquinas de 5px. */
+h3 {
+    background-color: rgba(0, 139, 139, 0.5);
+    padding: 0.5px;
+    border-radius: 5px;
+}
+
+/* REGLA 11: Los div descendientes del elemento con ID gallery ocupan el 100% del ancho. */
+#gallery div {
+    width: 100%;
+}
+
+/* Estilos de la tabla final para reproducir la maqueta. */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid darkcyan;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    font-weight: 900;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #e5e6e8;
+}
+
+tbody tr:nth-child(even) {
+    background-color: white;
+}
+
+/* Las imágenes ocupan el ancho disponible de su contenedor. */
+img {
+    width: 100%;
 }
