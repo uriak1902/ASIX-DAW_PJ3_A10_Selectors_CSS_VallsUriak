@@ -93,3 +93,32 @@ tbody tr:nth-child(even) {
 img {
     width: 100%;
 }
+
+/* Imagen CSS Syntax */
+#gallery img{
+    width:100%;
+    border:1px solid darkcyan;
+    border-radius:5px;
+}
+
+/* Tabla */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+th,td{
+    border:1px solid #999;
+    padding:10px;
+    text-align:left;
+}
+
+th{
+    background:darkcyan;
+    color:white;
+}
+
+tbody tr:nth-child(even){
+    background:#f2f2f2;
+}
